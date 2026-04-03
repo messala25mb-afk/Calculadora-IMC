@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de IMC</title>
+    <script src="calculadora.js"></script>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header>
+        <h1>Calculadora de IMC - Oficial OMS</h1>
+        <p>O IMC (Índice de Massa Corporal) é uma medida internacional, adotada pela OMS, para avaliar se uma pessoa está em seu peso ideal.</p>
+        <p>Ele é calculado dividindo o peso (kg) pela altura ao quadrado. Indicações incluem sobrepeso ou magreza, sendo crucial para monitorar riscos à saúde.</p>
+        <br>
+        
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Classificação do IMC (adultos):</h2>
+            <p>Abaixo de 18,5: Abaixo do peso.</p>
+            <p>18,5 – 24,9: Peso normal.</p>
+            <p>25,0 – 29,9: Sobrepeso.</p>
+            <p>30,0 ou mais: Obesidade.</p>
+            <br>
+        </section>
+    
+    </main>
+
+
+    <h1>Calculadora de IMC</h1>
+    <label for="peso">Peso(Kg): </label>
+    <input type="number" id="peso">
+
+    <br><br>
+
+    <label for="altura">Altura(Metros): </label>
+    <input type="number" id="altura">
+
+    <p id="resultado"></p>
+    <button onclick="calcularIMC()" >Calcular</button>
+    <br><br>
+
+    <footer>
+        <p>&copy; 2025 OMS Calculado de IMC - Todos os direitos reservados</p>
+    </footer>
+
+
+</body>
+</html>
