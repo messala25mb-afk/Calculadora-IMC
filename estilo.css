@@ -1,0 +1,57 @@
+/* ── RESET ── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/*Verificar esse reset*/
+
+/* Estilo geral da página */
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding:30px;
+}
+
+/* Títulos */
+h1 {
+    color: #2d6a4f;
+}
+
+h2 {
+    color: #333333;
+}
+
+/* Parágrafos */
+p {
+    color: #555555;
+    margin-bottom: 8px;
+}
+
+/* Campos de texto */
+input {
+    padding: 8px;
+    margin: 5px;
+    width: 200px;
+}
+
+/* Botão */
+button {
+    background-color: #2d6a4f;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #235c40;
+}
+
+/* Resultado */
+#resultado {
+    color: #2d6a4f;
+    font-weight: bold;
+    margin-top: 15px;
+}
